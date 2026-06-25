@@ -1,0 +1,6 @@
+{
+  "name": "ThreadAI Wardrobe Tracker",
+  "description": "Smart Capsule Wardrobe and Cost-Per-Wear tracker featuring AI-generated outfit recommendations, daily styling tips, and purchase efficiency analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
